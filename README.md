@@ -10,7 +10,7 @@ Passionate about building clean, functional, and scalable software solutions.
    Website for farmers to sell their products.  
   *Tech:* React,Tail wind CSS, Python
 
-- **[Scrabble game ](https://github.com/Natasha-01-design/Scrabble-Game)**  
+- **[Scrabble game ](https://scrabble-game-group1.vercel.app/)**  
    Game app to play scrabble game.  
   *Tech:* React,Java Sript ,PostgreSQL  
 
