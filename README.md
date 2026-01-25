@@ -25,10 +25,3 @@ Passionate about building clean, functional, and scalable software solutions.
 
 ---
 
-### 📫 Let’s Connect
-- 🌐 Upwork: [My Upwork Profile](https://www.upwork.com/freelancers/~01ed1b61387cee06fb?mp_source=share)  
-- 📧 Email: natashakarwitha6@gmail.com  
-
----
-⭐ *Check my pinned repositories below for more projects!*  
-
