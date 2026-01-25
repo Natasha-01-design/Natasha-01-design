@@ -6,22 +6,22 @@ Passionate about building clean, functional, and scalable software solutions.
 ---
 
 ### 🚀 Featured Projects  
-- **[Personal Graphic Design Website](https://github.com/Natasha-01-design/graphic-design-website)**  
-  🛒 Website showcasing the designers work and allows contacting with the client.  
-  *Tech:* HTML,CSS, JavaScript
+- **[Farmer's Link](https://farmer-s-link.vercel.app/)**  
+   Website for farmers to sell their products.  
+  *Tech:* React,Tail wind CSS, Python
 
 - **[Scrabble game ](https://github.com/Natasha-01-design/Scrabble-Game)**  
-  📚 Game app to play scrabble game.  
+   Game app to play scrabble game.  
   *Tech:* React,Java Sript ,PostgreSQL  
 
 
 ---
 
 ### 🛠️ Skills & Tools
-- Frontend: React, JavaScript, HTML, CSS, Tailwind  
-- Backend: Python (Flask), Node.js  
-- Databases: MySQL, PostgreSQL,
-- Version Control: Git & GitHub  
+- Frontend: React, JavaScript, HTML, CSS, Tailwind,React Native  
+- Backend: Python (Flask), Node.js
+- Databases: MySQL
+- Version Control:  GitHub  
 
 ---
 
