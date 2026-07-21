@@ -7,7 +7,7 @@ Passionate about building clean, functional, and scalable software solutions.
 
 ### 🚀 Featured Projects  
 - **[Farmer's Link](https://farmer-s-link.vercel.app/)**  
-   Website for farmers to sell their products.  
+   Sample Website for farmers to sell their products.  
   *Tech:* React,Tail wind CSS, Python
 
 - **[Scrabble game ](https://scrabble-game-group1.vercel.app/)**  
