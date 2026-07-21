@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Natasha Karwitha  
 
-💻 **Software Developer | Web & App Development**  
+💻 **Software Developer **  
 Passionate about building clean, functional, and scalable software solutions.  
 
 ---
@@ -11,7 +11,7 @@ Passionate about building clean, functional, and scalable software solutions.
   *Tech:* React,Tail wind CSS, Python
 
 - **[Scrabble game ](https://scrabble-game-group1.vercel.app/)**  
-   Game app to play scrabble game.  
+   Sample Game app to play scrabble game.  
   *Tech:* React,Java Sript ,PostgreSQL  
 
 
@@ -20,7 +20,7 @@ Passionate about building clean, functional, and scalable software solutions.
 ### 🛠️ Skills & Tools
 - Frontend: React, JavaScript, HTML, CSS, Tailwind,React Native  
 - Backend: Python (Flask), Node.js
-- Databases: MySQL
+- Databases: PostgreSQL 
 - Version Control:  GitHub  
 
 ---
